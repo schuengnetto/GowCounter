@@ -1,0 +1,12 @@
+__pycache__/
+*.db
+yolov8n.pt
+*.mp4
+*.avi
+*.mkv
+*.mov
+.venv/
+venv/
+env/
+.env
+.pytest_cache/

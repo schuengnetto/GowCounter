@@ -1,0 +1,7 @@
+tracker_type: bytetrack
+track_high_thresh: 0.3    # Limiar menor para detectar objetos parcialmente ocultos
+track_low_thresh: 0.1
+new_track_thresh: 0.4
+track_buffer: 120         # Memória de 120 frames (permite sumir por 4s a 30fps sem perder o ID)
+match_thresh: 0.95        # Alta tolerância na variação de tamanho do objeto ao reaparecer
+fuse_score: True          # Parâmetro obrigatório do motor do Ultralytics
